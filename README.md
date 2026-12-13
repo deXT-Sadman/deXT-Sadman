@@ -129,12 +129,6 @@ A local-first Android password manager built with Flutter and Material 3, featur
 
 </div>
 
-<div align="center">
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D contribution calendar" width="100%"/>
-</p>
-</div>
-
 ---
 
 ## 🚀 Current Mission
