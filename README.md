@@ -127,11 +127,6 @@ A local-first Android password manager built with Flutter and Material 3, featur
 
 ![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=deXT-Sadman&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-<img
-  src="https://github-stats-extended.vercel.app/api?username=deXT-Sadman&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=70a5fd&text_color=bf91f3&icon_color=70a5fd"
-  alt="deXT-Sadman's GitHub Stats"
-  width="480"
-/>
 
 </div>
 
